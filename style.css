@@ -1,0 +1,74 @@
+:root {
+  --bg: #090d17;
+  --panel: #151d30;
+  --line: #456286;
+  --text: #edf3ff;
+  --muted: #adbfda;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", "Segoe UI", Tahoma, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, #223e63 0, transparent 34%),
+    radial-gradient(circle at 82% 16%, #452458 0, transparent 31%),
+    var(--bg);
+}
+
+.shell {
+  width: min(96vw, 1320px);
+  margin: 1rem auto;
+  border: 1px solid #4a678e;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #1b2842, #141f33);
+  padding: 1rem;
+}
+
+h1 { margin: 0; }
+
+p {
+  margin: 0.35rem 0 0.85rem;
+  color: var(--muted);
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 0.75rem;
+}
+
+label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.24rem 0.4rem;
+  font-size: 0.85rem;
+}
+
+input[type="range"] {
+  grid-column: 1 / -1;
+  width: 100%;
+  accent-color: #6df0c8;
+}
+
+button {
+  border: 1px solid #6083ac;
+  border-radius: 10px;
+  background: #244063;
+  color: var(--text);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.45rem 0.6rem;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 1px solid #50739d;
+  border-radius: 12px;
+  background: #0d1829;
+}
